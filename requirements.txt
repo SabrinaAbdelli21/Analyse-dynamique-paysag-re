@@ -10,6 +10,10 @@ torchvision>=0.20.1
 
 ultralytics>=8.4.0
 
+# SAM 3 (via ultralytics) - nécessaire pour SAM3SemanticPredictor (prompts textuels/concepts)
+# évite un TypeError: 'SimpleTokenizer' object is not callable au premier appel avec text=...
+git+https://github.com/ultralytics/CLIP.git
+
 # SAM 1 (Meta) - fournit SamAutomaticMaskGenerator
 git+https://github.com/facebookresearch/segment-anything.git
 
